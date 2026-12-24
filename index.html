@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kiran Kashyap M, business development professional and technical trainer in Karnataka.">
+  <title>Kiran Kashyap M | Business Growth &amp; Partnerships</title>
+  <style>
+    :root {
+      --blue: #4169e1;
+      --blue-dark: #284bb8;
+      --ink: #172344;
+      --muted: #52617d;
+      --paper: #fbfcff;
+      --white: #fff;
+      --line: #d9e1f1;
+      --soft: #edf2ff;
+      --navy: #142344;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+    * { box-sizing: border-box }
+    html { scroll-behavior: smooth }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--sans) }
+    a { color: inherit }
+    a:focus-visible, video:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: auto }
+    .skip { position: absolute; left: -9999px }
+    .skip:focus { left: 16px; top: 12px; background: white; padding: 8px; z-index: 5 }
+    header { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line) }
+    .brand { text-decoration: none; font-size: 21px; font-weight: 800; letter-spacing: -.06em }
+    .brand span, .accent { color: var(--blue) }
+    nav { display: flex; align-items: center; gap: 23px }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600 }
+    nav a:hover { color: var(--blue) }
+    nav .contact-link { color: var(--blue-dark); padding: 9px 16px; border: 1px solid var(--blue); border-radius: 30px }
+    .hero { display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: 76px; padding: 82px 0 74px }
+    .eyebrow, .label { color: var(--blue-dark); text-transform: uppercase; font-size: 12px; font-weight: 750; letter-spacing: .13em }
+    .eyebrow { display: flex; align-items: center; gap: 12px }
+    .eyebrow::before { content: ''; width: 30px; height: 2px; background: var(--blue); flex: none }
+    h1, h2, h3, p { margin-top: 0 }
+    h1 { font: clamp(48px, 6.8vw, 84px)/1.02 var(--serif); letter-spacing: -.055em; margin: 20px 0 24px }
+    h1 em { color: var(--blue); font-weight: 400 }
+    .intro { color: var(--muted); font-size: 19px; max-width: 640px; margin-bottom: 0 }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px }
+    .button { display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--blue); border-radius: 30px; padding: 12px 20px; text-decoration: none; font-size: 14px; font-weight: 650; background: var(--blue); color: white }
+    .button:hover { background: var(--blue-dark); border-color: var(--blue-dark) }
+    .button.secondary { background: transparent; color: var(--blue-dark); border-color: var(--line) }
+    .button.secondary:hover { background: var(--soft); color: var(--blue-dark); border-color: var(--blue) }
+    .portrait { margin: 0; position: relative; aspect-ratio: 4/5; overflow: hidden; border-radius: 48% 48% 18px 18px; background: var(--soft); box-shadow: 0 18px 45px #263d781c }
+    .portrait img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 45% }
+    .summary-strip { border-block: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding: 18px 0; font-size: 13px; color: var(--muted) }
+    .summary-strip strong { color: var(--ink) }
+    section { padding: 78px 0; scroll-margin-top: 16px }
+    h2 { font: clamp(36px, 5vw, 55px)/1.08 var(--serif); letter-spacing: -.045em; margin: 10px 0 18px }
+    .section-intro { max-width: 680px; color: var(--muted); font-size: 17px }
+    .overview-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 30px }
+    .focus-card { border: 1px solid var(--line); background: var(--white); padding: 22px; border-radius: 16px }
+    .number { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--soft); color: var(--blue-dark); font-size: 12px; font-weight: 750; margin-bottom: 18px }
+    .focus-card h3 { font: 23px/1.2 var(--serif); letter-spacing: -.025em; margin-bottom: 9px }
+    .focus-card p { color: var(--muted); font-size: 15px; margin-bottom: 0 }
+    .training, .coverage { background: var(--soft) }
+    .feature { display: grid; grid-template-columns: minmax(220px, .65fr) 1.35fr; gap: 42px; align-items: center; margin-top: 30px; padding: 20px; border: 1px solid var(--line); background: var(--white); border-radius: 22px }
+    .feature video { display: block; width: 100%; height: 440px; border-radius: 13px; background: var(--navy); object-fit: contain }
+    .feature-copy { padding: 12px 22px 12px 0 }
+    .feature-copy h3 { font: clamp(27px, 3.5vw, 40px)/1.1 var(--serif); letter-spacing: -.035em; margin: 10px 0 13px }
+    .feature-copy p { color: var(--muted) }
+    .topics { list-style: none; display: flex; flex-wrap: wrap; gap: 9px; padding: 0; margin: 20px 0 0 }
+    .topics li, .language-list li { border: 1px solid var(--line); background: var(--white); border-radius: 30px; padding: 8px 15px; color: var(--blue-dark); font-size: 14px; font-weight: 650 }
+    .map-layout { display: grid; grid-template-columns: 1fr .83fr; align-items: center; gap: 48px; margin-top: 28px }
+    .map-panel { margin: 0; border: 1px solid var(--line); border-radius: 22px; padding: 16px 24px 12px; background-color: #f8faff; background-image: linear-gradient(#dbe5fa65 1px, transparent 1px), linear-gradient(90deg, #dbe5fa65 1px, transparent 1px); background-size: 24px 24px }
+    .map-panel img { width: 100%; max-height: 590px; display: block; object-fit: contain }
+    .map-caption { margin: 8px 0 0; font-size: 12px; color: var(--muted); text-align: center }
+    .region-title { text-transform: uppercase; font-size: 12px; letter-spacing: .11em; font-weight: 750; color: var(--blue-dark); margin: 22px 0 9px }
+    .city-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px }
+    .city-list li { display: flex; align-items: center; gap: 11px; font-size: 15px; line-height: 1.35 }
+    .city-number { display: inline-grid; place-items: center; width: 25px; height: 25px; flex: none; border-radius: 50%; background: var(--blue); color: white; font-size: 12px; font-weight: 700 }
+    .coverage-note { color: var(--muted); font-size: 14px; margin: 20px 0 0 }
+    .languages, .history { display: grid; grid-template-columns: .8fr 1.2fr; gap: 42px }
+    .languages { align-items: center }
+    .language-list { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; margin: 0 }
+    .language-list li { padding: 11px 20px; font-size: 16px }
+    .history { border-top: 1px solid var(--line) }
+    .timeline { border-top: 1px solid var(--line) }
+    .entry { padding: 19px 0; border-bottom: 1px solid var(--line) }
+    .entry h3 { font-size: 18px; margin: 0 0 3px }
+    .entry .meta { color: var(--blue-dark); font-weight: 600; font-size: 14px; margin: 0 0 7px }
+    .entry p:last-child { color: var(--muted); font-size: 15px; margin-bottom: 0 }
+    .gallery { border-top: 1px solid var(--line) }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 24px }
+    .media-card { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--white) }
+    .media-card video, .media-card img { display: block; width: 100%; height: 245px; object-fit: contain; background: var(--navy) }
+    .media-card img { background: var(--soft) }
+    .media-card figcaption { padding: 15px 17px; color: var(--muted); font-size: 14px }
+    .media-card figcaption strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 3px }
+    .contact { background: var(--navy); color: white; padding: 64px 0 }
+    .contact .label { color: #b9c9ff }
+    .contact p { color: #ccd6ee; max-width: 550px }
+    .contact .button { background: #fff; color: var(--blue-dark); border-color: white }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; margin-top: 20px }
+    footer { background: var(--navy); color: #b7c4df; padding: 18px 0; border-top: 1px solid #384866; font-size: 12px }
+    .footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+    @media (max-width: 900px) {
+      .overview-grid { grid-template-columns: repeat(2, 1fr) }
+      nav { gap: 12px }
+      .hero { gap: 35px }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: min(calc(100% - 32px), 560px) }
+      header { min-height: 64px }
+      nav a:not(.contact-link) { display: none }
+      .hero { grid-template-columns: 1fr; gap: 30px; padding: 48px 0 }
+      .portrait { width: min(70%, 300px); margin: auto }
+      .summary-strip { justify-content: flex-start }
+      section { padding: 55px 0 }
+      .overview-grid, .map-layout, .languages, .history, .feature, .gallery-grid { grid-template-columns: 1fr; gap: 16px }
+      .map-panel { padding: 12px }
+      .feature video { height: 390px }
+      .feature-copy { padding: 8px }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+
+    .overview-section { background: radial-gradient(ellipse at 95% 5%, #cbd9ff 0%, transparent 42%), radial-gradient(ellipse at 0% 100%, #dce6ff 0%, transparent 45%), linear-gradient(135deg,#f4f7ff,#e9efff); border-block: 1px solid #d5e0ff; position: relative; }
+    .overview-section .focus-card { background: #ffffffed; box-shadow: 0 8px 24px #284bb810; }
+    .business-illustration { width: 66px; height: 66px; display: block; margin-bottom: 18px; border-radius: 16px; background: var(--soft); padding: 9px; color: var(--blue-dark) }
+    .business-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; padding: 24px; border: 1px solid var(--line); background: white; border-radius: 22px; margin-top: 34px }
+    .business-feature figure { margin: 0; min-width: 0 }
+    .business-feature img { width: 100%; height: 270px; object-fit: contain; display: block; border-radius: 14px; background: var(--soft) }
+    .business-feature figcaption, .field-photo figcaption { color: var(--muted); font-size: 12px; margin-top: 7px }
+    .business-feature h3 { font: 32px/1.15 var(--serif); margin: 8px 0 12px }
+    .business-feature p { color: var(--muted) }
+    .map-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; color: var(--muted); margin: 12px 0 }
+    .legend-building, .legend-dot { color: var(--blue); font-weight: 750 }
+    .network-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 9px }
+    .network-list li { display: flex; align-items: flex-start; gap: 9px; font-size: 14px; line-height: 1.4 }
+    .network-list .city-number { width: 24px; height: 24px }
+    .visit-chips { display: flex; flex-wrap: wrap; gap: 7px }
+    .visit-chips span { border: 1px solid #c5d3f5; color: var(--blue-dark); background: white; border-radius: 20px; padding: 5px 11px; font-size: 13px }
+    .field-photo { margin: 24px 0 0; max-width: 760px }
+    .field-photo img { width: 100%; max-height: 360px; object-fit: cover; object-position: center; border-radius: 16px; display: block }
+    @media (max-width: 760px) { .business-feature { grid-template-columns: 1fr; gap: 18px; padding: 15px } .business-feature img { height: 210px } }
+    .institution-details { margin-top: 16px; color: var(--muted); font-size: 14px }
+    .institution-details summary { cursor: pointer; color: var(--blue-dark); font-weight: 650 }
+    .institution-details ul { padding-left: 20px }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+    <symbol id="icon-growth" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 53h46M15 47V35h9v12m5 0V26h9v21m5 0V16h9v31M10 27l16-10 10 3L52 7m-10 0h10v10"/></g></symbol>
+    <symbol id="icon-team" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="18" r="7"/><circle cx="13" cy="27" r="5"/><circle cx="51" cy="27" r="5"/><path d="M20 49v-5c0-8 5-13 12-13s12 5 12 13v5M5 49v-5c0-6 3-10 9-10m36 0c6 0 9 4 9 10v5M13 55h38"/></g></symbol>
+    <symbol id="icon-network" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="30" r="8"/><circle cx="12" cy="12" r="5"/><circle cx="52" cy="12" r="5"/><circle cx="12" cy="50" r="5"/><circle cx="52" cy="50" r="5"/><path d="M17 16l9 9m12 0 10-9M17 46l9-10m12 0 10 10"/></g></symbol>
+    <symbol id="icon-phone" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="19" width="38" height="33" rx="6"/><path d="M13 22v-5c0-6 7-9 19-9s19 3 19 9v5h-9v-6c-5-2-15-2-20 0v6zM23 31h4m5 0h4m5 0h3m-21 8h4m5 0h4m5 0h3m-21 8h4m5 0h4"/></g></symbol>
+    <symbol id="icon-light" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 36a15 15 0 1 1 20 0c-4 4-5 7-5 11H28c0-4-1-7-5-11zM28 51h10m-8 5h6M33 3v3M9 18l5 2m36-2 5-3M12 36l5-3m32 0 5 3"/><path d="m29 32 4 5 5-9"/></g></symbol>
+    <symbol id="icon-partners" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="17" r="7"/><circle cx="44" cy="17" r="7"/><path d="M7 43v-4c0-7 5-11 13-11 4 0 7 1 10 4m4 0c3-3 6-4 10-4 8 0 13 4 13 11v4M17 48l9 7 8-2 13-11-5-5-10 6-5-4-10 9zm9 7 6 3 7-5"/></g></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#main">KIRAN KASHYAP<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#overview">Overview</a>
+      <a href="#experience">Experience</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#gallery">Gallery</a>
+      <a class="contact-link" href="#contact">Get in touch ↗</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Kiran Kashyap M · Business development</div>
+        <h1>Your partner in <em>business growth.</em></h1>
+        <p class="intro">I’m Kiran Kashyap M. I help businesses connect the dots from visibility and lead generation to sales conversations, follow-up and closure, using both online and on-ground approaches.</p>
+        <div class="actions">
+          <a class="button" href="#overview">Explore my strengths ↓</a>
+          <a class="button secondary" href="#contact">Contact me ↗</a>
+        </div>
+      </div>
+      <figure class="portrait"><img src="kiran-kashyap.jpg" alt="Portrait of Kiran Kashyap M"></figure>
+    </div>
+    <div class="wrap summary-strip">
+      <span><strong>Based in</strong> Kolar, Karnataka</span>
+      <span><strong>Focus</strong> Business development &amp; sales</span>
+      <span><strong>Reach</strong> North &amp; South Karnataka</span>
+    </div>
+
+    <section class="overview-section" id="overview">
+      <div class="wrap">
+        <div class="label">Professional strengths</div>
+        <h2>One partner for business growth</h2>
+        <p class="section-intro">From building awareness to closing sales, I bring together people, market knowledge and practical technology support. I help businesses plan and coordinate the complete journey through online and offline approaches.</p>
+        <div class="overview-grid">
+          <article class="focus-card"><svg class="business-illustration" viewBox="0 0 64 64" aria-hidden="true"><use href="#icon-network"/></svg><h3>Market networking</h3><p>Building connections with customers, institutions and business partners.</p></article>
+          <article class="focus-card"><svg class="business-illustration" viewBox="0 0 64 64" aria-hidden="true"><use href="#icon-light"/></svg><h3>Visibility &amp; leads</h3><p>Supporting social media outreach, awareness and lead generation.</p></article>
+          <article class="focus-card"><svg class="business-illustration" viewBox="0 0 64 64" aria-hidden="true"><use href="#icon-growth"/></svg><h3>Sales development</h3><p>Working through field visits, customer discussions, follow-up and sales closure.</p></article>
+          <article class="focus-card"><svg class="business-illustration" viewBox="0 0 64 64" aria-hidden="true"><use href="#icon-team"/></svg><h3>People &amp; technology</h3><p>Connecting customers, vendors and teams to coordinate practical business solutions.</p></article>
+        </div>
+        <div class="actions"><a class="button" href="#contact">Connect for business support ↗</a></div>
+      </div>
+    </section>
+
+    <section class="coverage" id="coverage">
+      <div class="wrap">
+        <div class="label">Regional coverage</div>
+        <h2>Across Karnataka</h2>
+        <p class="section-intro">My business travel spans northern, central and southern Karnataka. The map brings together institution locations in the college records and other areas I have visited.</p>
+        <div class="map-layout">
+          <figure class="map-panel"><img src="karnataka-network.svg" alt="Karnataka map with numbered institution markers and dots for additional visited cities"><figcaption class="map-caption">Town locations are approximate. Numbered buildings match the location list.</figcaption></figure>
+          <div>
+            <div class="map-legend"><span><span class="legend-building">▣</span> Institution location</span><span><span class="legend-dot">●</span> Other visited city</span></div>
+            <h3 class="region-title">Institution locations</h3>
+            <ol class="network-list">
+              <li><span class="city-number">1</span><span>Nippani</span></li>
+              <li><span class="city-number">2</span><span>Hirekodi, Chikodi</span></li>
+              <li><span class="city-number">3</span><span>Athani</span></li>
+              <li><span class="city-number">4</span><span>Bagalkote</span></li>
+              <li><span class="city-number">5</span><span>Lingasugur</span></li>
+              <li><span class="city-number">6</span><span>Mudigere</span></li>
+              <li><span class="city-number">7</span><span>Arsikere</span></li>
+              <li><span class="city-number">8</span><span>Hassan</span></li>
+              <li><span class="city-number">9</span><span>Srirangapatna</span></li>
+            </ol>
+            <details class="institution-details"><summary>View college details</summary>
+              <ul>
+                <li>Nippani · Shri Parshwanath Brahmacharyashram Gurukul Campus</li>
+                <li>Hirekodi, Chikodi · Gurukripa PU College</li>
+                <li>Athani and Bagalkote · Prarthana PU College</li>
+                <li>Lingasugur · Vidyachetana PU College, Rashtrapita Bapuji PU College</li>
+                <li>Mudigere · Harish PU College</li>
+                <li>Arsikere · Expert PU College</li>
+                <li>Hassan · Good Citizen PU College</li>
+                <li>Srirangapatna · Gurukula PU College</li>
+              </ul>
+            </details>
+            <h3 class="region-title">Additional regional visits</h3>
+            <div class="visit-chips"><span>Belagavi</span><span>Dharwad</span><span>Hubballi</span><span>Koppal</span><span>Ballari</span><span>Shivamogga</span><span>Chikkamagaluru</span><span>Mysuru</span></div>
+            <p class="coverage-note">College records include locations across these towns. My visits also include other locations across Karnataka.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap languages" id="languages">
+      <div><div class="label">Communication</div><h2>Languages</h2><p class="section-intro">I’m proficient in six languages and use them to connect with people across regions.</p></div>
+      <ul class="language-list" aria-label="Languages spoken">
+        <li>Telugu</li><li>Kannada</li><li>Tamil</li><li>English</li><li>Hindi</li><li>Tulu</li>
+      </ul>
+    </section>
+    <section class="wrap history" id="experience">
+      <div><div class="label">Background</div><h2>Experience &amp; education</h2></div>
+      <div class="timeline">
+        <article class="entry"><h3>Business Development Manager</h3><p class="meta">STEMx Innovations Pvt. Ltd. · Offer received in Dec 2026</p><p>The offer listed Bengaluru as the initial work location.</p></article>
+        <article class="entry"><h3>Business &amp; Sales</h3><p class="meta">Vithsutra Technologies Pvt. Ltd. · 2025–2026</p><p>Supported institutional telephone sales, installation and after-sales service coordination, alongside lead generation and customer relationships.</p><details><summary>View telephone solution</summary><img src="vithsutra-telephone.png" alt="Vithsutra telephone system" loading="lazy" style="width:100%;max-width:300px;border-radius:12px"></details></article>
+        <article class="entry"><h3>Vlight · Business support</h3><p class="meta">Lighting brand</p><p>Supported brand growth through business development and customer connections.</p></article>
+        <article class="entry"><h3>Technical Trainer</h3><p class="meta">Classrooms &amp; institutions · Karnataka</p><p>Deliver training in robotics and electronics fundamentals and soft skills.</p></article>
+        <article class="entry"><h3>BE, Electronics &amp; Communication Engineering</h3><p class="meta">Alva’s Institute of Engineering and Technology · 2025</p><p>My engineering education supports my understanding of technology and training subjects.</p></article>
+      </div>
+    </section>
+    <div class="wrap"><figure class="field-photo"><img src="field-engagement.jpg" alt="On-site equipment discussion" loading="lazy"><figcaption>On-site interaction</figcaption></figure></div>
+    <section class="training" id="training">
+      <div class="wrap">
+        <div class="label">Technical trainer</div>
+        <h2>Learning in the classroom</h2>
+        <p class="section-intro">I deliver sessions on foundational robotics, electronics and soft skills, using clear explanations and demonstrations to engage learners. My workshops also introduce industrial automation concepts.</p>
+        <div class="feature">
+          <video controls playsinline preload="none" poster="classroom.jpg" aria-label="Classroom training recording">
+            <source src="training-1.mp4" type="video/mp4">
+            <a href="training-1.mp4">Open the training recording</a>
+          </video>
+          <div class="feature-copy">
+            <div class="label">Featured recording</div>
+            <h3>Training with students</h3>
+            <p>A silent, cropped view of a classroom session where I explain concepts to learners.</p>
+            <ul class="topics" aria-label="Training subjects">
+              <li>Robotics fundamentals</li><li>Electronics fundamentals</li><li>Soft skills</li>
+            </ul>
+            <div class="actions"><a class="button secondary" href="#gallery">More recordings &amp; posters ↓</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap gallery" id="gallery">
+      <div class="label">Training gallery</div>
+      <h2>Recordings &amp; event posters</h2>
+      <p class="section-intro">Classroom recordings and notices from training programmes and student events.</p>
+      <div class="gallery-grid">
+        <figure class="media-card">
+          <video controls playsinline preload="none" poster="training-2.jpg" aria-label="Training recording 2"><source src="training-2.mp4" type="video/mp4"><a href="training-2.mp4">Open recording</a></video>
+          <figcaption><strong>Classroom session</strong>Training recording</figcaption>
+        </figure>
+        <figure class="media-card">
+          <video controls playsinline preload="none" poster="training-3.jpg" aria-label="Training recording 3"><source src="training-3.mp4" type="video/mp4"><a href="training-3.mp4">Open recording</a></video>
+          <figcaption><strong>Student interaction</strong>Training recording</figcaption>
+        </figure>
+        <figure class="media-card">
+          <video controls playsinline preload="none" poster="training-4.jpg" aria-label="Training recording 4"><source src="training-4.mp4" type="video/mp4"><a href="training-4.mp4">Open recording</a></video>
+          <figcaption><strong>Classroom interaction</strong>Training recording</figcaption>
+        </figure>
+        <figure class="media-card">
+          <a href="smvitm-workshop.jpg" target="_blank" rel="noopener"><img src="smvitm-workshop.jpg" alt="SMVITM workshop poster naming Kiran Kashyap as resource person" loading="lazy"></a>
+          <figcaption><strong>SMVITM workshop</strong>Resource person · 8–9 Dec 2026</figcaption>
+        </figure>
+        <figure class="media-card">
+          <a href="yen-nova.jpg" target="_blank" rel="noopener"><img src="yen-nova.jpg" alt="YEN NOVA poster naming Kiran Kashyap M among the judges" loading="lazy"></a>
+          <figcaption><strong>YEN NOVA Buildathon</strong>Judge · 6–7 Oct 2026</figcaption>
+        </figure>
+        <figure class="media-card">
+          <a href="pesitm-programme.jpg" target="_blank" rel="noopener"><img src="pesitm-programme.jpg" alt="PESITM student development programme on industrial robotics poster" loading="lazy"></a>
+          <figcaption><strong>PESITM student development programme</strong>Industrial robotics · 27–28 Mar 2026</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="label">Get in touch</div>
+        <h2>Let’s connect</h2>
+        <p>Reach out for business development, market connections, offline sales support or technology coordination.</p>
+        <a class="button" href="mailto:access.kirankashyap@gmail.com">Email Kiran ↗</a>
+        <div class="contact-links">
+          <a href="mailto:access.kirankashyap@gmail.com">access.kirankashyap@gmail.com</a>
+          
+          <a href="https://www.linkedin.com/in/kiran-kashyap-112884227/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer">
+      <span>© 2026 Kiran Kashyap M · Karnataka, India</span>
+      <span>Map boundaries from <a href="https://github.com/datta07/INDIAN-SHAPEFILES">INDIAN-SHAPEFILES</a> · <a href="map-license.txt">MIT license</a> · Town data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span>
+    </div>
+  </footer>
+</body>
+</html>
