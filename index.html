@@ -142,6 +142,14 @@
     .institution-details { margin-top: 16px; color: var(--muted); font-size: 14px }
     .institution-details summary { cursor: pointer; color: var(--blue-dark); font-weight: 650 }
     .institution-details ul { padding-left: 20px }
+
+    .outreach-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 24px }
+    .outreach-card { padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: white }
+    .outreach-card h3 { font: 25px/1.2 var(--serif); margin-bottom: 14px }
+    .outreach-card ul { padding-left: 20px; margin: 0; color: var(--muted) }
+    .outreach-card li { margin: 8px 0 }
+    .outreach-card strong { color: var(--ink) }
+    @media (max-width:760px) { .outreach-grid { grid-template-columns: 1fr } }
   </style>
 </head>
 <body>
@@ -204,10 +212,10 @@
         <h2>Across Karnataka</h2>
         <p class="section-intro">My business travel spans northern, central and southern Karnataka. The map brings together institution locations in the college records and other areas I have visited.</p>
         <div class="map-layout">
-          <figure class="map-panel"><img src="karnataka-network.svg" alt="Karnataka map with numbered institution markers and dots for additional visited cities including Chikkamagaluru, Shivamogga, Moodbidri, Mangaluru and Udupi"><figcaption class="map-caption">Town locations are approximate. Numbered buildings match the location list.</figcaption></figure>
+          <figure class="map-panel"><img src="karnataka-network.svg" alt="Karnataka map with numbered telephone institution markers, visited city dots and Vithsutra workshop area rings"><figcaption class="map-caption">Town locations are approximate. Numbered buildings match telephone institution locations. Dark rings show workshop areas.</figcaption></figure>
           <div>
-            <div class="map-legend"><span><span class="legend-building">▣</span> Institution location</span><span><span class="legend-dot">●</span> Other visited city</span></div>
-            <h3 class="region-title">Institution locations</h3>
+            <div class="map-legend"><span><span class="legend-building">▣</span> Telephone institution</span><span><span class="legend-dot">●</span> Other visited city</span><span><span style="color:#142344;font-weight:750">◉</span> Workshop / event area</span></div>
+            <h3 class="region-title">Telephone institution locations</h3>
             <ol class="network-list">
               <li><span class="city-number">1</span><span>Nippani</span></li>
               <li><span class="city-number">2</span><span>Hirekodi, Chikodi</span></li>
@@ -238,6 +246,44 @@
         </div>
       </div>
     </section>
+
+    <section class="wrap outreach" id="outreach">
+      <div class="label">Institutional outreach</div>
+      <h2>Education &amp; workshop network</h2>
+      <p class="section-intro">Vithsutra lists the following institutions and outreach programmes on its training page. The locations below identify the institutions, while my own training and business experience is shown separately.</p>
+      <div class="outreach-grid">
+        <article class="outreach-card">
+          <h3>Engineering &amp; universities</h3>
+          <ul>
+            <li><strong>Alva’s Education Foundation</strong> · Moodbidri</li>
+            <li><strong>JNN College of Engineering</strong> · Shivamogga</li>
+            <li><strong>A.J. Institute of Engineering &amp; Technology</strong> · Mangaluru</li>
+            <li><strong>Yenepoya Institute of Technology</strong> · Moodbidri</li>
+            <li><strong>Tontadarya College of Engineering</strong> · Gadag</li>
+            <li><strong>PES Institute of Technology &amp; Management</strong> · Shivamogga</li>
+            <li><strong>GM University</strong> · Davanagere</li>
+            <li><strong>Proudhadevaraya Institute of Technology</strong> · Hosapete</li>
+          </ul>
+        </article>
+        <article class="outreach-card">
+          <h3>Polytechnics &amp; outreach</h3>
+          <ul>
+            <li><strong>S. N. Mudbidri Polytechnic</strong> · Moodbidri</li>
+            <li><strong>SDM Polytechnic</strong> · Ujire</li>
+            <li><strong>Vivekananda Polytechnic</strong> · Puttur</li>
+            <li><strong>National Education Society</strong> · Shivamogga</li>
+            <li><strong>Christ King English School</strong> · Location not specified</li>
+            <li><strong>International Jamboree</strong> · Location not specified</li>
+            <li><strong>Scouts and Guides</strong> · Location not specified</li>
+          </ul>
+        </article>
+      </div>
+      <h3 class="region-title">Portfolio event highlights</h3>
+      <div class="visit-chips"><span>SMVITM · Bantakal, Udupi</span><span>PESITM · Shivamogga</span><span>Yenepoya Institute of Technology · Moodbidri</span></div>
+      <p class="coverage-note">Event posters and recordings are available in the <a href="#gallery">training gallery</a>.</p>
+      <p class="coverage-note">Source <a href="https://www.vithsutra.com/" target="_blank" rel="noopener">Vithsutra’s workshop listing</a>. Map rings indicate approximate workshop or portfolio event areas. The telephone institution records remain in the regional coverage section.</p>
+    </section>
+
     <section class="wrap languages" id="languages">
       <div><div class="label">Communication</div><h2>Languages</h2><p class="section-intro">I’m proficient in six languages and use them to connect with people across regions.</p></div>
       <ul class="language-list" aria-label="Languages spoken">
